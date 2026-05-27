@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo da Velha - Arena</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="tela-login">
+    <div class="login-box">
+        <h1>X <span>VS</span> O</h1>
+        <p>Nova Partida</p>
+        <input id="input-nome" type="text" placeholder="Digite seu nome...">
+        <button class="btn-main" onclick="entrar()">ENTRAR NO JOGO</button>
+    </div>
+</div>
+
+<div id="tela-jogo" style="display: none;">
+    <div class="header">
+        <h2>PLACAR</h2>
+        <div class="scoreboard">
+            <div class="score-box">X: <span id="score-x">0</span></div>
+            <div class="score-box">O: <span id="score-o">0</span></div>
+        </div>
+        <p id="info-player"></p>
+    </div>
+
+    <div id="status-message"></div>
+    <div class="board" id="board"></div>
+
+    <div class="controls">
+        <button id="btn-continuar" class="btn-main" onclick="proximaRodada()" style="display:none;">PRÓXIMA RODADA</button>
+        <button class="btn-reset" onclick="terminarJogo()">TERMINAR E SAIR</button>
+    </div>
+</div>
+
+<script src="api.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+body {
+    background: #0d0d0d;
+    color: white;
+    font-family: 'Syne', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-box {
+    background: #161616;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #2a2a2a;
+    width: 350px;
+}
+
+#tela-jogo {
+    display: none;
+    text-align: center;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    margin: 20px auto;
+    width: 320px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    cursor: pointer;
+    border: 1px solid #333;
+}
+
+.red {
+    color: #e84343;
+}
+
+.blue {
+    color: #4fa8e8;
+}
+
+#status-message {
+    background: #1a1a1a;
+    border: 2px solid #444;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-weight: 800;
+    display: none;
+    color: white;
+}
+
+input {
+    background: #1f1f1f;
+    border: 1px solid #333;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-transform: uppercase;
+}
+
+.btn-entrar {
+    background: white;
+    color: black;
+}
+
+.btn-reset {
+    background: transparent;
+    color: #ff4444;
+    border: 1px solid #ff4444 !important;
+    margin-top: 20px;
+}
